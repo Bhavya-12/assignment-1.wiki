@@ -1,5 +1,5 @@
 assignement-1
- money counting machine
+ NOTE COUNTING PIGGY BANK
 
 Invention
 
@@ -35,3 +35,11 @@ In some modern automated teller machines, currency counters allow for cash depos
 
 ![](https://i.ytimg.com/vi/JhXgbFfR34k/maxresdefault.jpg)
 ![](https://i.ytimg.com/vi/tMcAC7YrXq4/maxresdefault.jpg)
+
+PIGGY BANK
+
+Piggy bank (sometimes penny bank or money box) is the traditional name of a coin container normally used by children. The piggy bank is known to collectors as a "still bank" as opposed to the "mechanical banks" popular in the early 20th century. These items are also often used by companies for promotional purposes. The use of the name 'piggy bank' gave rise to its widely recognized 'pig' shape, and many financial service companies use piggy banks as logos for their savings products.
+
+Piggy banks are usually made of ceramic or porcelain.[1] They are generally painted and serve as a pedagogical device to teach the rudiments of thrift and savings to children; money can be easily inserted. Many piggy banks have a rubber plug located on the underside; others are made of vinyl and have a removable nose for easy coin access. Some incorporate electronic systems which calculate the amount of money deposited.[2] Some piggy banks do not have an opening besides the slot for inserting coins, which will lead to smashing the piggy bank with a hammer or by other means, to obtain the money within.
+
+
